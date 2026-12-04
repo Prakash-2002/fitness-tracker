@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Careers | FitnessTracker AI</title>
+
+<meta name="description" content="Join the mission at FitnessTracker AI. Build the future of AI-powered nutrition for India.">
+<meta name="author" content="FitHealth Wellness Solutions">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #020617; /* slate-950 */
+    color: #cbd5e1; /* slate-300 */
+}
+
+.premium-card {
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 24px;
+    padding: 32px;
+}
+
+        .glass {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 14px;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.39);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.45);
+        }
+
+        .blob {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(5, 150, 105, 0.05) 100%);
+            filter: blur(80px);
+            border-radius: 50%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        #mobileMenu {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: translateY(-20px);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        #mobileMenu.open {
+            transform: translateY(0);
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+</style>
+
+</head>
+
+<body class="antialiased overflow-x-hidden min-h-screen relative bg-[#020617]">
+
+<div class="blob top-[-100px] left-[-100px]"></div>
+
+    <header class="fixed top-0 left-0 w-full glass z-50">
+
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div
+                        class="w-10 h-10 bg-emerald-500 text-white flex items-center justify-center rounded-xl font-bold shadow-lg shadow-emerald-500/20">
+                        F
+                    </div>
+                    <span class="text-xl font-extrabold text-white tracking-tight">
+                        Fitness<span class="text-emerald-500">Tracker</span>
+                    </span>
+                </a>
+            </div>
+
+            <nav class="hidden lg:flex gap-10 font-medium text-slate-400">
+                <a href="index.html#features" class="hover:text-emerald-400 transition-colors">Features</a>
+                <a href="index.html#technology" class="hover:text-emerald-400 transition-colors">Technology</a>
+                <a href="index.html#pricing" class="hover:text-emerald-400 transition-colors">Pricing</a>
+                <a href="team.html" class="hover:text-emerald-400 transition-colors">Team</a>
+                <a href="about.html" class="hover:text-emerald-400 transition-colors">About</a>
+                <a href="contact.html" class="hover:text-emerald-400 transition-colors">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="https://app.fitnesstracker.in" class="btn-primary hidden md:flex">
+                    Launch App
+                </a>
+                <button id="menuBtn" class="lg:hidden text-white p-2">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu"
+            class="absolute top-20 left-6 right-6 lg:hidden bg-slate-900 border border-slate-800 p-6 rounded-3xl shadow-2xl z-40">
+            <nav class="flex flex-col gap-5 font-semibold text-slate-300">
+                <a href="index.html#features">Features</a>
+                <a href="index.html#technology">Technology</a>
+                <a href="index.html#pricing">Pricing</a>
+                <a href="team.html">Team</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://app.fitnesstracker.in" class="btn-primary mt-4 text-center">Launch App</a>
+            </nav>
+        </div>
+
+    </header>
+
+<div class="max-w-4xl mx-auto reveal pt-48 pb-12 px-6">
+
+    <header class="mb-20">
+        <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight">
+            Join the <span class="text-emerald-500 italic">Mission</span>
+        </h1>
+        <p class="text-xl leading-relaxed text-slate-400 max-w-2xl">
+            We are building the future of AI-powered health technology for 1.4 billion people. 
+            Join us to scale intelligent tools for millions.
+        </p>
+    </header>
+
+    <!-- STATUS -->
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 mb-12">
+        <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+        </span>
+        <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest leading-none">Hiring Opening Soon</span>
+    </div>
+
+    <!-- ROLES -->
+    <div class="grid gap-6">
+
+        <div class="premium-card bg-slate-900/50 border border-slate-800 flex justify-between items-center opacity-60">
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-1">AI/ML Engineer</h3>
+                <p class="text-sm text-slate-500 font-medium italic">Focus: Vertex AI & Google Gemini Vision</p>
+            </div>
+            <div class="text-right">
+                <span class="block text-xs uppercase tracking-widest text-slate-600 mb-3 font-bold">Remote / India</span>
+                <span class="px-6 py-2 bg-slate-800 text-slate-500 rounded-xl font-bold border border-white/5">Locked</span>
+            </div>
+        </div>
+
+        <div class="premium-card bg-slate-900/50 border border-slate-800 flex justify-between items-center opacity-60">
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-1">React Native Lead</h3>
+                <p class="text-sm text-slate-500 font-medium italic">Focus: Mobile UI & Cross-platform Apps</p>
+            </div>
+            <div class="text-right">
+                <span class="block text-xs uppercase tracking-widest text-slate-600 mb-3 font-bold">Remote / India</span>
+                <span class="px-6 py-2 bg-slate-800 text-slate-500 rounded-xl font-bold border border-white/5">Locked</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- TECH CULTURE -->
+    <div class="mt-24 reveal">
+        <h2 class="text-3xl font-bold text-white mb-10">Technology Culture</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="p-8 bg-slate-900 border border-slate-800 rounded-3xl">
+                <div class="w-12 h-12 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-6">
+                    <span class="text-xl">🛠️</span>
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 italic">Modern Stack</h4>
+                <p class="text-slate-500 text-sm leading-relaxed">
+                    We are cloud-native and AI-first. You will work with <strong>Vertex AI</strong>, <strong>Gemini</strong>, 
+                    and <strong>Google Cloud Platform</strong> to build products that solve real problems for real people.
+                </p>
+            </div>
+            <div class="p-8 bg-slate-900 border border-slate-800 rounded-3xl">
+                <div class="w-12 h-12 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-6">
+                    <span class="text-xl">🚀</span>
+                </div>
+                <h4 class="text-xl font-bold text-white mb-4 italic">Innovation Focused</h4>
+                <p class="text-slate-500 text-sm leading-relaxed">
+                    We push the boundaries of what's possible with multimodal AI. From image detection to natural language health 
+                    insights, our mission is to build the world's best health AI for India.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="mt-24 text-center p-12 border-t border-slate-900">
+        <p class="text-slate-500 mb-4 text-lg italic font-medium">Want to be first in line?</p>
+        <p class="text-white text-xl">
+            Send your resume and portfolio to 
+            <span class="text-emerald-400 font-bold font-mono">support@fitnesstracker.in</span>
+        </p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="mt-32 border-t border-slate-900 pt-12 flex flex-wrap justify-center gap-10 text-xs font-bold uppercase tracking-[0.2em] text-slate-600">
+        <a href="https://play.google.com/store/apps/details?id=com.fitnesstrackerai" target="_blank" class="text-emerald-500 hover:underline">Google Play Store</a>
+        <a href="https://www.indusappstore.com/apps/health-and-fitness/fitness-tracker-ai-powered-fitness/com.fitnesstrackerai/?page=details&id=com.fitnesstrackerai" target="_blank" class="text-emerald-500 hover:underline text-emerald-500/80">Indus App Store</a>
+        <a href="about.html" class="hover:text-emerald-400">About</a>
+        <a href="team.html" class="hover:text-emerald-400 text-emerald-500">Team</a>
+        <a href="contact.html" class="hover:text-emerald-400">Contact</a>
+        <a href="privacy.html" class="hover:text-emerald-400">Privacy</a>
+        <a href="terms.html" class="hover:text-emerald-400">Terms</a>
+    </footer>
+
+</div>
+
+    <script>
+        /* MOBILE MENU */
+        const menuBtn = document.getElementById("menuBtn")
+        const mobileMenu = document.getElementById("mobileMenu")
+        let isMenuOpen = false
+
+        menuBtn.onclick = () => {
+            isMenuOpen = !isMenuOpen
+            mobileMenu.classList.toggle("open")
+            menuBtn.innerHTML = isMenuOpen
+                ? '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>'
+                : '<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>'
+        }
+
+        /* INTERSECTION OBSERVER */
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add("active")
+                }
+            })
+        }, { threshold: 0.1 })
+
+        document.querySelectorAll(".reveal")?.forEach(el => observer.observe(el))
+    </script>
+</body>
+
+<style>
+.reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
+
+</body>
+</html>
