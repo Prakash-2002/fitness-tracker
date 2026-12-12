@@ -5,6 +5,12 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        if (location.pathname.endsWith('/index.html')) {
+            const cleanPath = location.pathname === '/index.html' ? '/' : location.pathname.replace(/\/index\.html$/, '');
+            history.replaceState(null, '', cleanPath + location.search + location.hash);
+        }
+    </script>
 
     <title>FitnessTracker AI | Indian Nutrition Intelligence</title>
 
@@ -139,7 +145,7 @@
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
 
             <div class="flex items-center gap-3">
-                <a href="index.html" class="flex items-center gap-3">
+                <a href="/" class="flex items-center gap-3">
                     <div
                         class="w-10 h-10 bg-emerald-500 text-white flex items-center justify-center rounded-xl font-bold shadow-lg shadow-emerald-500/20">
                         F
@@ -154,9 +160,9 @@
                 <a href="#features" class="hover:text-emerald-400 transition-colors">Features</a>
                 <a href="#technology" class="hover:text-emerald-400 transition-colors">Technology</a>
                 <a href="#pricing" class="hover:text-emerald-400 transition-colors">Pricing</a>
-                <a href="team.html" class="hover:text-emerald-400 transition-colors ">Team</a>
-                <a href="about.html" class="hover:text-emerald-400 transition-colors">About</a>
-                <a href="contact.html" class="hover:text-emerald-400 transition-colors">Contact</a>
+                <a href="/team" class="hover:text-emerald-400 transition-colors ">Team</a>
+                <a href="/about" class="hover:text-emerald-400 transition-colors">About</a>
+                <a href="/contact" class="hover:text-emerald-400 transition-colors">Contact</a>
             </nav>
 
             <div class="flex items-center gap-4">
@@ -180,9 +186,9 @@
                 <a href="#features">Features</a>
                 <a href="#technology">Technology</a>
                 <a href="#pricing">Pricing</a>
-                <a href="team.html">Team</a>
-                <a href="about.html">About</a>
-                <a href="contact.html">Contact</a>
+                <a href="/team">Team</a>
+                <a href="/about">About</a>
+                <a href="/contact">Contact</a>
                 <a href="https://app.fitnesstracker.in" class="btn-primary mt-4 text-center">Launch App</a>
             </nav>
         </div>
@@ -348,9 +354,9 @@
 
                 <!-- CONTROLS -->
                 <button id="prevSlide"
-                    class="absolute -left-16 top-1/2 -translate-y-1/2 w-12 h-12 bg-slate-900 border border-slate-800 rounded-full flex items-center justify-center text-white hover:bg-emerald-500 transition-all shadow-xl">❮</button>
+                    class="absolute -left-16 top-1/2 -translate-y-1/2 w-12 h-12 bg-slate-900 border border-slate-800 rounded-full flex items-center justify-center text-white hover:bg-emerald-500 transition-all shadow-xl">â®</button>
                 <button id="nextSlide"
-                    class="absolute -right-16 top-1/2 -translate-y-1/2 w-12 h-12 bg-slate-900 border border-slate-800 rounded-full flex items-center justify-center text-white hover:bg-emerald-500 transition-all shadow-xl">❯</button>
+                    class="absolute -right-16 top-1/2 -translate-y-1/2 w-12 h-12 bg-slate-900 border border-slate-800 rounded-full flex items-center justify-center text-white hover:bg-emerald-500 transition-all shadow-xl">â¯</button>
 
                 <!-- DOTS -->
                 <div id="sliderDots" class="flex justify-center gap-3 mt-10"></div>
@@ -377,7 +383,7 @@
                 <div class="premium-card">
                     <div
                         class="w-14 h-14 bg-emerald-500/10 rounded-2xl flex items-center justify-center mb-6 border border-emerald-500/20">
-                        <span class="text-2xl">📸</span>
+                        <span class="text-2xl">ðŸ“¸</span>
                     </div>
                     <h3 class="text-xl font-bold text-white mb-4">AI Food Scan</h3>
                     <p class="text-slate-400 leading-relaxed">Detect nutrition, calories, and macros instantly from meal
@@ -387,7 +393,7 @@
                 <div class="premium-card">
                     <div
                         class="w-14 h-14 bg-emerald-500/10 rounded-2xl flex items-center justify-center mb-6 border border-emerald-500/20">
-                        <span class="text-2xl">🏃</span>
+                        <span class="text-2xl">ðŸƒ</span>
                     </div>
                     <h3 class="text-xl font-bold text-white mb-4">Activity Tracking</h3>
                     <p class="text-slate-400 leading-relaxed">Seamlessly track steps, exercises, and caloric burn in
@@ -397,7 +403,7 @@
                 <div class="premium-card">
                     <div
                         class="w-14 h-14 bg-emerald-500/10 rounded-2xl flex items-center justify-center mb-6 border border-emerald-500/20">
-                        <span class="text-2xl">📊</span>
+                        <span class="text-2xl">ðŸ“Š</span>
                     </div>
                     <h3 class="text-xl font-bold text-white mb-4">Health Insights</h3>
                     <p class="text-slate-400 leading-relaxed">AI-powered analytics that provide deep insights into your
@@ -407,7 +413,7 @@
                 <div class="premium-card">
                     <div
                         class="w-14 h-14 bg-emerald-500/10 rounded-2xl flex items-center justify-center mb-6 border border-emerald-500/20">
-                        <span class="text-2xl">🍛</span>
+                        <span class="text-2xl">ðŸ›</span>
                     </div>
                     <h3 class="text-xl font-bold text-white mb-4">Indian Diet AI</h3>
                     <p class="text-slate-400 leading-relaxed">Specially trained to recognize regional Indian dishes with
@@ -516,7 +522,7 @@
 
                 <div class="premium-card relative">
                     <h3 class="text-xl font-bold text-white mb-4">Starter</h3>
-                    <p class="text-5xl font-extrabold text-white mb-8">₹0 <span
+                    <p class="text-5xl font-extrabold text-white mb-8">â‚¹0 <span
                             class="text-lg text-slate-500 font-normal">Free Forever</span></p>
 
                     <ul class="space-y-4 text-left mb-10 text-slate-400">
@@ -552,7 +558,7 @@
                     </div>
 
                     <h3 class="text-xl font-bold text-white mb-4">Pro Plan</h3>
-                    <p class="text-5xl font-extrabold text-white mb-8">₹999 <span
+                    <p class="text-5xl font-extrabold text-white mb-8">â‚¹999 <span
                             class="text-lg text-slate-500 font-normal">/ year</span></p>
 
                     <ul class="space-y-4 text-left mb-10 text-slate-300">
@@ -691,19 +697,19 @@
             <div>
                 <h4 class="text-white font-bold mb-6">Company</h4>
                 <ul class="space-y-4 text-slate-500">
-                    <li><a href="about.html" class="hover:text-emerald-400 transition-colors">About Story</a></li>
-                    <li><a href="team.html" class="hover:text-emerald-400 transition-colors">Team & Leadership</a></li>
-                    <li><a href="contact.html" class="hover:text-emerald-400 transition-colors">Contact Support</a></li>
-                    <li><a href="careers.html" class="hover:text-emerald-400 transition-colors">Careers</a></li>
+                    <li><a href="/about" class="hover:text-emerald-400 transition-colors">About Story</a></li>
+                    <li><a href="/team" class="hover:text-emerald-400 transition-colors">Team & Leadership</a></li>
+                    <li><a href="/contact" class="hover:text-emerald-400 transition-colors">Contact Support</a></li>
+                    <li><a href="/careers" class="hover:text-emerald-400 transition-colors">Careers</a></li>
                 </ul>
             </div>
 
             <div>
                 <h4 class="text-white font-bold mb-6">Legal</h4>
                 <ul class="space-y-4 text-slate-500">
-                    <li><a href="privacy.html" class="hover:text-emerald-400 transition-colors">Privacy Policy</a></li>
-                    <li><a href="terms.html" class="hover:text-emerald-400 transition-colors">Terms of Service</a></li>
-                    <li><a href="security.html" class="hover:text-emerald-400 transition-colors">Security Details</a>
+                    <li><a href="/privacy" class="hover:text-emerald-400 transition-colors">Privacy Policy</a></li>
+                    <li><a href="/terms" class="hover:text-emerald-400 transition-colors">Terms of Service</a></li>
+                    <li><a href="/security" class="hover:text-emerald-400 transition-colors">Security Details</a>
                     </li>
                 </ul>
             </div>
@@ -712,7 +718,7 @@
 
         <div
             class="max-w-7xl mx-auto px-6 pt-16 mt-16 border-t border-slate-900 flex flex-col md:flex-row justify-between items-center gap-6">
-            <p class="text-slate-600 text-sm">© 2026 FitHealth Wellness Solutions. All rights reserved.</p>
+            <p class="text-slate-600 text-sm">Â© 2026 FitHealth Wellness Solutions. All rights reserved.</p>
             <div class="flex flex-wrap items-center gap-8 mt-4 md:mt-0">
                 <a href="https://play.google.com/store/apps/details?id=com.fitnesstrackerai" target="_blank"
                     rel="noopener noreferrer" class="text-emerald-500 text-xs font-bold hover:underline">Google Play
